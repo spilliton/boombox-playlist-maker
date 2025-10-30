@@ -17,5 +17,17 @@
       "matches": ["*://app.boombox.io/*"],
       "js": ["content.js"]
     }
-  ]
+  ],
+  "commands": {
+    "add-url": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+B",
+        "mac": "Command+Shift+B"
+      },
+      "description": "Add current Boombox URL to playlist"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
 }
