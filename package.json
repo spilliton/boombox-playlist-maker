@@ -1,0 +1,23 @@
+{
+  "name": "boombox-playlist-maker",
+  "version": "1.0.0",
+  "description": "Chrome extension to track Boombox URLs and export as TSV",
+  "scripts": {
+    "dev": "/Applications/Google\\ Chrome.app/Contents/MacOS/Google\\ Chrome --load-extension=$(pwd)",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui"
+  },
+  "keywords": [
+    "chrome-extension",
+    "boombox"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@vitest/ui": "^4.0.5",
+    "happy-dom": "^20.0.10",
+    "jsdom": "^27.0.1",
+    "vitest": "^4.0.5"
+  }
+}

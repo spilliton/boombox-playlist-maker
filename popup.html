@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 400px;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      font-size: 18px;
+      margin: 0 0 15px 0;
+    }
+    #status {
+      margin-bottom: 15px;
+      padding: 10px;
+      background: #f0f0f0;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      font-size: 14px;
+      cursor: pointer;
+      border: none;
+      border-radius: 4px;
+      background: #4CAF50;
+      color: white;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    button:disabled {
+      background: #cccccc;
+      cursor: not-allowed;
+    }
+    #copyBtn, #copySheetsBtn {
+      background: #2196F3;
+    }
+    #copyBtn:hover, #copySheetsBtn:hover {
+      background: #0b7dda;
+    }
+    #clearBtn {
+      background: #f44336;
+    }
+    #clearBtn:hover {
+      background: #da190b;
+    }
+    #urlList {
+      max-height: 300px;
+      overflow-y: auto;
+      margin-top: 15px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+    .url-item {
+      padding: 10px;
+      border-bottom: 1px solid #eee;
+      font-size: 12px;
+    }
+    .url-item:last-child {
+      border-bottom: none;
+    }
+    .url-item strong {
+      display: block;
+      margin-bottom: 5px;
+      color: #333;
+    }
+    .url-item a {
+      color: #2196F3;
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .url-item a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>Boombox Playlist Maker</h1>
+  <div id="status">Tracked URLs: <strong id="count">0</strong></div>
+  <button id="addBtn">Add Current Page</button>
+  <button id="copyBtn">Copy All as TSV</button>
+  <button id="copySheetsBtn">Copy for Google Sheets</button>
+  <button id="clearBtn">Clear All</button>
+  <div id="urlList"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

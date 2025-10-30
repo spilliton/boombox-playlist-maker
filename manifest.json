@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Boombox Playlist Maker",
+  "version": "1.0.0",
+  "description": "Copy Urls From Boombox (they will queue up), then copy them all in one go into a google doc",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png"
+    }
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["*://app.boombox.io/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://app.boombox.io/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
